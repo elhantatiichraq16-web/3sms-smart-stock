@@ -1,0 +1,2 @@
+STOCK: 6a0f8e43-3685-41ad-8abd-ad90a661f7ea
+IOT: cc26cf41-1b6c-4204-8254-b36c07c07c27
